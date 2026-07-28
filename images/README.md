@@ -1,3 +1,0 @@
-![Future](images/logo.png)
-
-
